@@ -2,6 +2,10 @@
 
 [walkthrough.md](https://github.com/projectdanube/XDINinja-swing/blob/master/resources/Invite%20Connection%20to%20Profile%20%28Manual%29/walkthrough.md)
 
+# Architecture
+
+[architecture.odp](https://github.com/projectdanube/XDINinja-swing/blob/master/resources/Invite%20Connection%20to%20Profile%20%28Manual%29/architecture.odp)
+
 # Sequence Diagram
 
 [websequencediagrams.png](https://raw.githubusercontent.com/projectdanube/XDINinja-swing/master/resources/Invite%20Connection%20to%20Profile%20%28Manual%29/websequencediagrams.png)
@@ -9,5 +13,3 @@
 [websequencediagrams.txt](https://raw.githubusercontent.com/projectdanube/XDINinja-swing/master/resources/Invite%20Connection%20to%20Profile%20%28Manual%29/websequencediagrams.txt)
 
 ![](https://raw.githubusercontent.com/projectdanube/XDINinja-swing/master/resources/Invite%20Connection%20to%20Profile%20%28Manual%29/websequencediagrams.png)
-
-# Architecture Diagram

@@ -1,4 +1,7 @@
-=alice requests $get and $push access to =bob's profile. =bob approves the request. =alice is able to read =bob's profile and receives pushes if =bob's profile is updated.
+1. **=alice** sends a connection request to **=bob** to gain **$get** and $push access to **=bob**'s profile. 
+1. **=bob** approves the connection request.
+1. **=alice** is able to read **=bob**'s profile.
+1. **=alice** receives pushes if **=bob**'s profile is updated.
 
 # Architecture
 

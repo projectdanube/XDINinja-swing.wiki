@@ -1,4 +1,4 @@
-1. **=alice** sends a connection request to **=bob** to gain **$get** and $push access to **=bob**'s profile. 
+1. **=alice** sends a connection request to **=bob** to gain **$get** and **$push** access to **=bob**'s profile. 
 1. **=bob** approves the connection request.
 1. **=alice** is able to read **=bob**'s profile.
 1. **=alice** receives pushes if **=bob**'s profile is updated.

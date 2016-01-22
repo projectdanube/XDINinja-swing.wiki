@@ -1,3 +1,5 @@
+=alice requests $get and $push access to =bob's profile. =bob approves the request. =alice is able to read =bob's profile and receives pushes if =bob's profile is updated.
+
 # Architecture
 
 [architecture.pdf](https://github.com/projectdanube/XDINinja-swing/blob/master/resources/Request%20Connection%20to%20Profile/architecture.pdf)

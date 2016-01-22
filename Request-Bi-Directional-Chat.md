@@ -4,6 +4,8 @@
 
 # Architecture
 
+[architecture.pdf](https://github.com/projectdanube/XDINinja-swing/blob/master/resources/Request%20Bi-Directional%20Chat/architecture.pdf)
+
 [architecture.odp](https://github.com/projectdanube/XDINinja-swing/blob/master/resources/Request%20Bi-Directional%20Chat/architecture.odp)
 
 # Sequence Diagram

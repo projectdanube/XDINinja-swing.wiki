@@ -6,6 +6,8 @@
 
 [websequencediagrams.png](https://raw.githubusercontent.com/projectdanube/XDINinja-swing/master/resources/Request%20Bi-Directional%20Chat/websequencediagrams.png)
 
+[websequencediagrams.txt](https://raw.githubusercontent.com/projectdanube/XDINinja-swing/master/resources/Request%20Bi-Directional%20Chat/websequencediagrams.txt)
+
 ![](https://raw.githubusercontent.com/projectdanube/XDINinja-swing/master/resources/Request%20Bi-Directional%20Chat/websequencediagrams.png)
 
 # Architecture Diagram

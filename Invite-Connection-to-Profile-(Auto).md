@@ -1,6 +1,6 @@
 1. **=alice** sends a connection invitation to **=bob** to gain **$get** and **$push** access to **=alice**'s profile.
 1. **=bob** approves the connection invitation and a connection request is sent to **=alice**.
-1. The connection request from **=bob** to =alice is automatically approved.
+1. The connection request from **=bob** to **=alice** is automatically approved.
 1. **=bob** is able to read **=alice**'s profile.
 1. **=bob** receives pushes if **=alice**'s profile is updated.
 

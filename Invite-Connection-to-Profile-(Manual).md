@@ -1,12 +1,12 @@
-# Walkthrough
-
-[walkthrough.md](https://github.com/projectdanube/XDINinja-swing/blob/master/resources/Invite%20Connection%20to%20Profile%20%28Manual%29/walkthrough.md)
-
 # Architecture
 
 [architecture.pdf](https://github.com/projectdanube/XDINinja-swing/blob/master/resources/Invite%20Connection%20to%20Profile%20%28Manual%29/architecture.pdf)
 
 [architecture.odp](https://github.com/projectdanube/XDINinja-swing/blob/master/resources/Invite%20Connection%20to%20Profile%20%28Manual%29/architecture.odp)
+
+# Walkthrough
+
+[walkthrough.md](https://github.com/projectdanube/XDINinja-swing/blob/master/resources/Invite%20Connection%20to%20Profile%20%28Manual%29/walkthrough.md)
 
 # Sequence Diagram
 

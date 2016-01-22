@@ -4,6 +4,8 @@
 
 # Architecture
 
+[architecture.pdf](https://github.com/projectdanube/XDINinja-swing/blob/master/resources/Request%20Connection%20to%20Profile/architecture.pdf)
+
 [architecture.odp](https://github.com/projectdanube/XDINinja-swing/blob/master/resources/Request%20Connection%20to%20Profile/architecture.odp)
 
 # Sequence Diagram

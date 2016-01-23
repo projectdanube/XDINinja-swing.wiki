@@ -2,7 +2,7 @@
 1. **=bob** approves the connection request.
 1. **=alice** is able to write to **=bob**'s chat channel.
 1. **=bob** approves the connection invitation and a connection request is sent to **=alice**.
-1. **=alice** approves the connection request.
+1. The connection request from **=bob** to **=alice** is automatically approved.
 1. **=bob** is able to write to **=alice**'s chat channel.
 
 # Architecture
